@@ -1,5 +1,21 @@
-# CNN
+# CNN Audio Classification
 
-The code was developed by myself and CUCUMBER AN OrSN COMPANY of variety of Fully-Connected Neural Networks using Pytorch package as a part of exercise 5 for Machine Learning course 89511 at Bar Ilan University.
+## Overview
 
-It has to be mentioned that train, valid and test datasets are missing in this github, due to file size restrictions.
+A deep learning project focused on classifying spoken words from audio recordings using a Convolutional Neural Network (CNN).
+
+The project uses the Google Speech Commands dataset, consisting of 30 spoken-word categories, and implements an audio classification pipeline using PyTorch.
+
+## Methodology
+
+- Audio preprocessing and conversion of WAV files into spectrograms using Short-Time Fourier Transform (STFT).
+- Spectrogram log transformation, Z-score normalization, and fixed-length input preparation.
+- Design and implementation of a CNN architecture combining convolutional layers, Batch Normalization, ReLU activations, and Max Pooling.
+- Integration of fully connected layers for 30-class classification.
+- Model training using Adam optimization and Negative Log-Likelihood (NLL) loss.
+- Model evaluation on a validation set, achieving approximately 88%–93% accuracy after 10 epochs.
+- Generation of predictions for the test set.
+
+## Collaboration
+
+Developed in collaboration with CUCUMBER AN OrSN COMPANY.
