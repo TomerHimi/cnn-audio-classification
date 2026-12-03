@@ -18,4 +18,4 @@ The project uses the Google Speech Commands dataset, consisting of 30 spoken-wor
 
 ## Collaboration
 
-Developed in collaboration with CUCUMBER AN OrSN COMPANY.
+Developed in collaboration with CUCUMBER an OrSN Company.
