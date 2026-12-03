@@ -1,20 +1,14 @@
 # CNN Audio Classification
 
-## Overview
+A PyTorch-based Convolutional Neural Network (CNN) for spoken word classification using audio spectrograms.
 
-A deep learning project focused on classifying spoken words from audio recordings using a Convolutional Neural Network (CNN).
+### Methodology
 
-The project uses the Google Speech Commands dataset, consisting of 30 spoken-word categories, and implements an audio classification pipeline using PyTorch.
-
-## Methodology
-
-- Audio preprocessing and conversion of WAV files into spectrograms using Short-Time Fourier Transform (STFT).
-- Spectrogram log transformation, Z-score normalization, and fixed-length input preparation.
-- Design and implementation of a CNN architecture combining convolutional layers, Batch Normalization, ReLU activations, and Max Pooling.
-- Integration of fully connected layers for 30-class classification.
-- Model training using Adam optimization and Negative Log-Likelihood (NLL) loss.
-- Model evaluation on a validation set, achieving approximately 88%–93% accuracy after 10 epochs.
-- Generation of predictions for the test set.
+- **Audio preprocessing:** Converted WAV files into spectrogram representations using Short-Time Fourier Transform (STFT).
+- **CNN architecture:** Built an 8-layer CNN with Batch Normalization, ReLU activation, and Max Pooling.
+- **Classification:** Designed Fully Connected layers for 30-class spoken word classification.
+- **Model training:** Trained using the Adam optimizer and Negative Log-Likelihood (NLL) loss, with a learning rate of 0.001 over 10 epochs.
+- **Model evaluation:** Achieved 88%–93% validation accuracy and generated predictions for unseen test samples.
 
 ## Collaboration
 
