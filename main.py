@@ -1,6 +1,5 @@
-#DEVELOPED BY Tomer Himi & CUCUMBER AN OrSN COMPANY.
-#UNAUTHORIZED COPY OF THIS WORK IS STRICTLY PROHIBITED.
-#ALL RIGHTS RESERVED.
+# Developed by Tomer Himi & CUCUMBER AN OrSN COMPANY.
+# Copyright (c) 2020. All rights reserved.
 
 import os
 import os.path
